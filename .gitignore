@@ -1,0 +1,19 @@
+node_modules/
+.env
+.env.local
+.env.*.local
+dist/
+build/
+coverage/
+playwright-report/
+test-results/
+*.log
+.DS_Store
+Thumbs.db
+plan.md
+target/
+*.jar
+*.war
+.idea/
+*.iml
+project 2.pdf
