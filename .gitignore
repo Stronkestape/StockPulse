@@ -17,3 +17,5 @@ target/
 .idea/
 *.iml
 project 2.pdf
+.study-notes/
+AGENTS.md
